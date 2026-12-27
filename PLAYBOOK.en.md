@@ -1,4 +1,4 @@
-# Playbook: building the 4 C's into your routine
+# Playbook: building the 4 Cs into your routine
 
 Short on purpose. There's no program to install: you just need an AI chat you already use.
 

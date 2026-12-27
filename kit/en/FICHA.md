@@ -1,4 +1,4 @@
-# The 4 C's Sheet
+# The 4 Cs Sheet
 
 One role at a time. Start with where you are today and move up when the signal appears.
 
