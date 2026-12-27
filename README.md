@@ -15,7 +15,7 @@ Um kit grátis para quem usa IA no trabalho e sente que está sempre ficando par
 ## Peça para a sua IA
 
 ```
-Quero usar a IA com o método dos quatro C, em que ela tem um papel: consultor (responde), colega (conhece o meu trabalho), contratado (faz o serviço e para onde eu mandar) e coach (me treina).
+Quero usar a IA com o método dos quatro C, em que ela tem um papel: consultor (responde), colega (conhece o meu trabalho), contratado (faz o serviço e para nos pontos que eu marcar) e coach (me treina).
 Me faça uma pergunta de cada vez para descobrir qual papel serve à minha tarefa desta semana. Depois me dê o pedido pronto para esse papel e o sinal de que posso passar para o próximo. Não peça dados de clientes, de saúde nem das minhas finanças.
 ```
 

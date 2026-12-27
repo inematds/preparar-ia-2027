@@ -1,24 +1,24 @@
 # 4º C: Coach
 
-La IA puede hacerte más inteligente hoy y más débil mañana. Úsala también para entrenar.
+La IA puede hacerte más listo hoy y más débil mañana. Úsala también para entrenar.
 
 ## Ensayo de conversación difícil
 
 ```
 Eres un jefe exigente. Quiero un aumento y un ascenso.
-Haz una pregunta a la vez, cuestiona mis respuestas y ponme una nota al final,
-diciendo qué mejorar. No me elogies para complacerme.
+Haz una pregunta a la vez, cuestiona mis respuestas y dame una calificación al final,
+diciendo qué puedo mejorar. No me elogies para complacerme.
 ```
 
 Para subir la dificultad, en la siguiente ronda:
 
 ```
-Repítelo con más presión. Ahora eres el jefe de mi jefe y crees que todavía no estoy a la altura.
+Repítelo con más presión. Ahora eres el jefe de mi jefe y crees que todavía no estoy listo.
 ```
 
-Sirve para pedir más plazo, dar retroalimentación difícil, negociar un precio o un contrato. No uses nombres ni datos reales de colegas.
+Sirve para pedir más plazo, dar retroalimentación dura, negociar un precio o un contrato. No uses nombres ni datos reales de colegas.
 
-## Las dos cubetas
+## Los dos baldes
 
 Haz una lista de tus tareas de la semana y sepáralas:
 
@@ -27,7 +27,7 @@ Haz una lista de tus tareas de la semana y sepáralas:
 | correo, resumir, dar formato | análisis, estrategia, enfoque profundo |
 | delégalo a la IA | hazlo primero tú, y solo después pide la crítica |
 
-Pregunta para separarlas: si hago esto mejor, ¿cambia algo en mí o en el resultado? Si no cambia, es información.
+Pregunta para separarlas: si hago esto mejor, ¿cambia algo en mí o en el resultado? Si no cambia nada, es información.
 
 ```
 Hice esto sin ayuda:
