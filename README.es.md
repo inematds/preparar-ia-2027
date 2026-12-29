@@ -12,6 +12,8 @@ Un kit gratis para quienes usan IA en el trabajo y sienten que siempre se están
 
 **https://inematds.github.io/preparar-ia-2027/guia/es/**
 
+🎬 Video (en portugués): [Deja de correr detrás de la IA: las cuatro C para usar en 2027 sin quedarte atrás](https://www.youtube.com/watch?v=TlU-WJdi8Zo)
+
 ## Pídeselo a tu IA
 
 ```

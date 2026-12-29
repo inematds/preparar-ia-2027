@@ -12,6 +12,8 @@ A free kit for people who use AI at work and feel they're always falling behind.
 
 **https://inematds.github.io/preparar-ia-2027/guia/en/**
 
+🎬 Video (in Portuguese): [Stop chasing AI: the four Cs to use in 2027 so you don't fall behind](https://www.youtube.com/watch?v=TlU-WJdi8Zo)
+
 ## Ask your AI
 
 ```
